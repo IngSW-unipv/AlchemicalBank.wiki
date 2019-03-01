@@ -1,0 +1,13 @@
+# Elenco dei partecipanti
+
+### GreedyWizard (predefinito)
+
+Mago che chiude il fondo ogni volta che gli viene posta la scelta.
+
+### PatientWizard (predefinito)
+
+Mago che non chiude mail il fondo.
+
+### WackyWizard (predefinito)
+
+Mago che lancia una monetina per decidere se chiudere o meno il fondo.
