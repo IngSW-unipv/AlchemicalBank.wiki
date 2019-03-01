@@ -45,3 +45,11 @@ La tabella qui sotto mostra il valore del fondo per i due maghi in funzione del 
 | 10 | 2048 | 🔒 8192 |
 | 11 | 🔒 16384 | 4096 |
 | 12 | 8192 | 🔒 32768 |
+
+## Regole del gioco
+
+Il gioco simula un certo numero di anni di investimento.  Per ciascun anno i concorrenti vengono accoppiati
+casualmente in modo che possano aprire e gestire un fondo comune.  Al termine della simulazione viene stilata
+una classifica che elenca i concorrenti in ordine di profitto decrescente.  Il concorrente che totalizza il profitto maggiore vince.  Il numero di anni di investimento verrà cambiato per stilare la classifica "ufficiale".
+
+I dettagli di carattere tecnico sono presentati nel testo degli [[Esercizi]].
