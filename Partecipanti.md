@@ -14,4 +14,8 @@ Mago che lancia una monetina per decidere se chiudere o meno il fondo.
 
 ### MatteoZaccariniWizard
 
-Mago che prova a massimizare i guadagni v1.0
+Mago che prova a massimizzare i guadagni v1.0
+
+### GentiliniSergio
+
+Mago che si prende tutto appena prima di fine anno.
