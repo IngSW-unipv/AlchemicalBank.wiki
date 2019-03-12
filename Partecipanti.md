@@ -27,3 +27,7 @@ Non sono veramente un mago...
 ### TartaWizard
 
 Mago che in silenzio si prende tutto all'ultimo.
+
+### GentiliniRoberto
+
+Mago che valuta quando prendere in base alla media annua dell'avversario.
