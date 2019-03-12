@@ -18,7 +18,7 @@ Mago che prova a massimizzare i guadagni v1.0
 
 ### GentiliniSergio
 
-Mago che si prende tutto appena prima di fine anno.
+Mago che si prende tutto appena prima di fine anno, o un po' prima se e` alle strette.
 
 ### PonyWizard
 
