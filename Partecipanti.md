@@ -39,3 +39,7 @@ Mago che valuta in base all'ordine di apertura
 ### VetranoDario
 
 Mago che aspetta a chiudere se ha più monete totali del partner.
+
+### CottaRamusinoAdriano
+
+Mago poco preparato ma tutto sommato con buone intenzioni
