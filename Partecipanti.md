@@ -22,7 +22,7 @@ Mago che si prende tutto appena prima di fine anno.
 
 ### PonyWizard
 
-Mago pensato umilmente per vincere
+Non sono veramente un mago...
 
 ### TartaWizard
 
