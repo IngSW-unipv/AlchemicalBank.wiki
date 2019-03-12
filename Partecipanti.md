@@ -11,3 +11,7 @@ Mago che non chiude mail il fondo.
 ### WackyWizard (predefinito)
 
 Mago che lancia una monetina per decidere se chiudere o meno il fondo.
+
+### MatteoZaccariniWizard
+
+Mago che prova a massimizare i guadagni v1.0
