@@ -55,3 +55,7 @@ Mago fiducioso, cerca di massimizzare il profitto di tutti.
 ### SecchiAndrea
 Mago che chiude il più tardi possibile
 
+### SmartWizardLodigiani
+
+Mago che cerca di chiudere il più tardi possibile
+
