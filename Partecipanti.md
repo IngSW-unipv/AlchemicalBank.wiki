@@ -31,3 +31,7 @@ Mago che in silenzio si prende tutto all'ultimo.
 ### GentiliniRoberto
 
 Mago che valuta quando prendere in base alla media annua dell'avversario.
+
+### BsOr
+
+Mago che valuta in base all'ordine di apertura
