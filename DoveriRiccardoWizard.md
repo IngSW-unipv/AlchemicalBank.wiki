@@ -1,0 +1,1 @@
+Mago che vuole massimizzare il profitto di tutti
