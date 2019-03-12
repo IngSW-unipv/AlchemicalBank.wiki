@@ -47,3 +47,7 @@ Mago poco preparato ma tutto sommato con buone intenzioni
 ### ChiericoNicolò
 
 Mago della semplicità.
+
+### DoveriRiccardoWizard
+
+Mago fiducioso, cerca di massimizzare il profitto di tutti.
