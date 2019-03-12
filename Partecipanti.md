@@ -55,6 +55,3 @@ Mago fiducioso, cerca di massimizzare il profitto di tutti.
 ### SecchiAndrea
 Mago che chiude il più tardi possibile
 
-### Ancwizard
-
-Non volevo fare il mago.
