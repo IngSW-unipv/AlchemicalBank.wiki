@@ -23,3 +23,7 @@ Mago che si prende tutto appena prima di fine anno.
 ### PonyWizard
 
 Mago pensato umilmente per vincere
+
+### TartaWizard
+
+Mago che in silenzio si prende tutto all'ultimo.
