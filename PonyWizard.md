@@ -1,1 +1,0 @@
-Mago pensato con umiltà per vincere
