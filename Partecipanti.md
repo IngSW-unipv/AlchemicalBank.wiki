@@ -6,7 +6,7 @@ Mago che chiude il fondo ogni volta che gli viene posta la scelta.
 
 ### PatientWizard (predefinito)
 
-Mago che non chiude mail il fondo.
+Mago che non chiude mai il fondo.
 
 ### WackyWizard (predefinito)
 
@@ -35,3 +35,7 @@ Mago che valuta quando prendere in base alla media annua dell'avversario.
 ### BsOr
 
 Mago che valuta in base all'ordine di apertura
+
+### VetranoDario
+
+Mago che aspetta a chiudere se ha più monete totali del partner.
