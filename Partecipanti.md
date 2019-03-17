@@ -59,3 +59,7 @@ Mago che chiude il più tardi possibile
 
 Mago che cerca di chiudere il più tardi possibile
 
+### CardoneLeonardo
+
+Mago ritardatario
+
