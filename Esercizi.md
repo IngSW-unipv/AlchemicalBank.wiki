@@ -8,9 +8,9 @@ Clonare il repository per ottenerne una versione in locale. Da terminale lanciar
 git clone https://github.com/IngSW-unipv/AlchemicalBank.git
 ```
 
-Importare il progetto nell'IDE IntelliJ. Per fare ciò è sufficiente selezionare il comando "Import Project" dalla schermata iniziale di IntelliJ oppure tramite il menu `File->New->Project from Existing Sources...`
+Importare il progetto nell'IDE Eclipse. Per fare ciò è sufficiente selezionare il comando "Import..." nel menu `File`
 
-In entrambi i casi, dopo aver selezionato la directory radice del progetto, IntelliJ dovrebbe individuare correttamente tutte le impostazioni necessarie (directory con i sorgenti, librerie, versione dello SDK...). Per verificare che tutto funzioni, selezionare `Run 'AlchemicalBank.main()'` dal menu contestuale che appare selezionando con il tasto destro la voce BlackMarket nel pannello a sinistra sotto le voci `AlchemicalBank/src/it.unipv.ingsw.alchemicalbank`. Se la procedura è andata a buon fine il progetto verrà compilato ed eseguito, fornendo in output un risultato (una classifica dei maghi predefiniti).
+Dopo aver selezionato la directory radice del progetto, Eclipse dovrebbe individuare correttamente tutte le impostazioni necessarie (directory con i sorgenti, librerie, versione dello SDK...). Per verificare che tutto funzioni, eseguire la classe `AlchemicalBank'. Se la procedura è andata a buon fine il progetto verrà compilato ed eseguito, fornendo in output un risultato (una classifica dei maghi predefiniti).
 
 Si consulti la pagina [[Struttura del progetto]] per una descrizione schematica delle classi che compongono il progetto.
 
