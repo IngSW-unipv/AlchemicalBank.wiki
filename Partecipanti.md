@@ -21,3 +21,6 @@ Se il conto, processato attraverso i seguenti calcoli : (conto/ 550 ) * 20,  è 
 
 ### DeborahTandurella (Deborah Tandurella)
 Mago che tiene il conto finché non supera le 1000 monete.
+
+## WizardKillertag (youssef h)
+tiene il conto finche non supera 90000 monete
