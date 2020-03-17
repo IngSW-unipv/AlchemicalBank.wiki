@@ -16,6 +16,8 @@ Mago che lancia una monetina per decidere se chiudere o meno il fondo.
 
 Tiene il conto finché non supera le 100 monete.
 
-
 ### WizardEdoardoDiana (Edoardo Diana)
 Se il conto, processato attraverso i seguenti calcoli : (conto/ 550 ) * 20,  è maggiore o uguale a 250 allora lancia una moneta per decidere cosa fare; altrimenti lascia aperto il fondo.
+
+### DeborahTandurella (Deborah Tandurella)
+Mago che tiene il conto finché non supera le 1000 monete.
