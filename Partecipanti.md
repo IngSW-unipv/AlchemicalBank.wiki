@@ -34,3 +34,6 @@ Mago che se è al sesto mese e ha guadagnato meno di 250 monete tiene aperto il 
 
 ## FrancescoMaffia (Francesco Maffia)
 Mago da migliorare
+
+## AlessandroBianchi (Alessandro Bianchi)
+Mago che tiene il conto fino al decimo mese
