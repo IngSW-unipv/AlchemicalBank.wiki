@@ -27,3 +27,6 @@ Mago che non fa nulla (per adesso).
 
 ## WizardKillertag (youssef h)
 tiene il conto finche non supera 90000 monete
+
+## RipariIrene (Irene Ripari)
+Mago che se è al sesto mese e ha guadagnato meno di 250 monete tiene aperto il fondo, se è a meno del sesto mese e ha meno di 100 monete tiene aperto il fondo, se è a più del sesto mese e ha più di 20000 monete liquida il fondo, altrimenti lo tiene aperto.
