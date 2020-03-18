@@ -14,7 +14,8 @@ Mago che lancia una monetina per decidere se chiudere o meno il fondo.
 
 ### Wizard100 (Claudio Cusano)
 
-Tiene il conto finché non supera le 100 monete.
+Tiene il conto finché non
+ supera le 100 monete.
 
 ### WizardEdoardoDiana (Edoardo Diana)
 Se il conto, processato attraverso i seguenti calcoli : (conto/ 550 ) * 20,  è maggiore o uguale a 250 allora lancia una moneta per decidere cosa fare; altrimenti lascia aperto il fondo.
@@ -30,3 +31,6 @@ tiene il conto finche non supera 90000 monete
 
 ## RipariIrene (Irene Ripari)
 Mago che se è al sesto mese e ha guadagnato meno di 250 monete tiene aperto il fondo, se è a meno del sesto mese e ha meno di 100 monete tiene aperto il fondo, se è a più del sesto mese e ha più di 20000 monete liquida il fondo, altrimenti lo tiene aperto.
+
+## FrancescoMaffia (Francesco Maffia)
+Mago da migliorare
