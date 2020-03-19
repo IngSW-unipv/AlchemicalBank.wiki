@@ -37,3 +37,6 @@ Mago da migliorare
 
 ## AlessandroBianchi (Alessandro Bianchi)
 Mago che tiene il conto fino al decimo mese
+
+## MinervaWizard (Simone Minerva)
+Mago che ritira al decimo mese
