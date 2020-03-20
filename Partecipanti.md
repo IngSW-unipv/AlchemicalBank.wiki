@@ -43,3 +43,6 @@ Mago che ritira al decimo mese
 
 ## Wizard102 (Andrea Giuliani)
 Mago che chiude il fondo il quinto mese se ha più di 300 monete
+
+## TestaGiulia (Giulia Testa)
+Mago che tiene il conto finchè non si supera l'ottavo mese 
