@@ -26,6 +26,9 @@ Mago che tiene il conto finché non supera le 1000 monete.
 ### LoserWizard (Alessandro Capici)
 Mago che non fa nulla (per adesso).
 
+### GrilloNeroWizard (Grillone Edoardo & Pusineri Andrea)
+Mago che di default tiene il conto fino all' 11° turno, se però l'avversario ha una quantità di monete inferiore, diminuisce in modo proporzionale il turno in cui chiudere.
+
 ## WizardKillertag (youssef h)
 tiene il conto finche non supera 90000 monete
 
