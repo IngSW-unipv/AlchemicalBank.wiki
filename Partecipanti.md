@@ -52,3 +52,6 @@ Mago che tiene il conto finchè non si supera l'ottavo mese
 
  ## Aggiunto IoicaliucMichele(458968)
  Tiene il conto finché non supera 100, come nell'esempio(Per ora)
+
+ ## StefanausMeravigliaus (stefano butera)
+ tiene il conto fino a che non supera 6000 oppure arrivato al 11 esimo mese non sia superata la soglia dei 5000
