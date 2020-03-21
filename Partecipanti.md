@@ -58,3 +58,6 @@ Mago che tiene il conto finchè non si supera l'ottavo mese
 
 ## BeatriceBurzo (446336)
 Mago che se è il primo chiude il conto dopo aver raggiunto le 17000 monete altrimenti lo chiude al raggiungimento delle 15000 monete.
+
+### HarryPotterWizard (Christian Kareem Cianci 436085)
+Mago che tiene il conto fino al raggiungimento di 10000 monete se è il secondo, altrimenti fino al raggiungimento di 20000.
