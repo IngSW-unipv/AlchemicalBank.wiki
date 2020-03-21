@@ -48,4 +48,7 @@ Mago che ritira al decimo mese
 Mago che chiude il fondo il quinto mese se ha più di 300 monete
 
 ## TestaGiulia (Giulia Testa)
-Mago che tiene il conto finchè non si supera l'ottavo mese 
+Mago che tiene il conto finchè non si supera l'ottavo mese
+
+ ## Aggiunto IoicaliucMichele(458968)
+ Tiene il conto finché non supera 100, come nell'esempio(Per ora)
