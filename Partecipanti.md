@@ -61,3 +61,6 @@ Mago che se è il primo chiude il conto dopo aver raggiunto le 17000 monete altr
 
 ### HarryPotterWizard (Christian Kareem Cianci 436085)
 Mago che tiene il conto fino al raggiungimento di 10000 monete se è il secondo, altrimenti fino al raggiungimento di 20000.
+
+### JohnNash (460927)
+Mago razionale che ha trovato l'equilibrio di Nash perfetto del gioco.
