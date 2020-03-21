@@ -56,7 +56,7 @@ Mago che tiene il conto finchè non si supera l'ottavo mese
  ## StefanausMeravigliaus (stefano butera)
  tiene il conto fino a che non supera 6000 oppure arrivato al 11 esimo mese non sia superata la soglia dei 5000
 
-## BeatriceBurzo (446336)
+### BeatriceBurzo (446336)
 Mago che se è il primo chiude il conto dopo aver raggiunto le 17000 monete altrimenti lo chiude al raggiungimento delle 15000 monete.
 
 ### HarryPotterWizard (Christian Kareem Cianci 436085)
