@@ -79,3 +79,6 @@ Chiude il fondo al decimo mese se è il secondo, altrimenti quando vengono super
 
 ### AndreaAltamore (458100)
 Mantiene il conto finché non supera 17000 monete.
+
+### FilippoTagliaferri(459259)
+Mago che tiene sempre il conto se è giocatore n.2 e nel caso contrario sceglie casualmente se chiudere o tenere il conto  
