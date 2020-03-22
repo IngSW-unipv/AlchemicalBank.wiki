@@ -71,5 +71,5 @@ Mago che blocca il conto solo se si trova nell'unidicesimo o nel dodicesimo mese
 ### RotaruDaniel (458867)
 Mago che chiude il conto se arriva all'ottavo mese.
 
-### FrancescaBariani (Francesca Bariani) 
+### FrancescaBariani (455399) 
 Tiene il conto finchè non supera 18000 monete o arriva all'ottavo mese.
