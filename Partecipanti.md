@@ -76,3 +76,6 @@ Tiene il conto finchè non supera 18000 monete o arriva all'ottavo mese.
 
 ### ModicaDanilo (456638)
 Chiude il fondo al decimo mese se è il secondo, altrimenti quando vengono superate le 5000 monete lancia una monetina per decidere se chiudere il fondo o meno.
+
+### AndreaAltamore (458100)
+Mantiene il conto finché non supera 17000 monete.
