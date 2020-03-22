@@ -67,3 +67,6 @@ Mago razionale che ha trovato l'equilibrio di Nash perfetto del gioco.
 
 ### MattiaSeravalli (455466)
 Mago che blocca il conto solo se si trova nell'unidicesimo o nel dodicesimo mese.
+
+### MatteoTagliaferri445953
+Mago che liquida il fondo solo se arriva ad almeno 18000 monete e ha superato il settimo mese da quando ha aperto il conto
