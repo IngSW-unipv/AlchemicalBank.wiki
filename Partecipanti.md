@@ -41,8 +41,8 @@ Mago che nel caso in cui ha un patrimonio totale sufficientemente maggiore dell'
 ## AlessandroBianchi (Alessandro Bianchi)
 Mago che tiene il conto fino al decimo mese
 
-## MinervaWizard (Simone Minerva)
-Mago che ritira al decimo mese
+## MinervaWizard (Simone Antonio Minerva)
+Mago che ama il rischio
 
 ## Wizard102 (Andrea Giuliani)
 Mago che chiude il fondo il quinto mese se ha più di 300 monete
