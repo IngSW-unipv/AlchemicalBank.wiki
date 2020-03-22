@@ -85,3 +85,6 @@ Mago che tiene sempre il conto se è giocatore n.2 e nel caso contrario sceglie 
 
 ### MimmoMerlino (Domenico Ragusa)
 Guardo la differenza tra il mio fondo e quello del mio avversario. Provo ad arrivare a chiudere oltre l'undicesimo mese però se c'è molta differenza intuisco che l'avversario è uno che chiude presto quindi provo ad anticiparlo chiudendo tra il settimo e l'ottavo mese.
+
+### SinghHaman (457547)
+Tiene il conto finchè non supera 15000 monete.
