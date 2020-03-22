@@ -73,3 +73,6 @@ Mago che chiude il conto se arriva all'ottavo mese.
 
 ### FrancescaBariani (455399) 
 Tiene il conto finchè non supera 18000 monete o arriva all'ottavo mese.
+
+### ModicaDanilo (456638)
+Chiude il fondo al decimo mese se è il secondo, altrimenti quando vengono superate le 5000 monete lancia una monetina per decidere se chiudere il fondo o meno.
