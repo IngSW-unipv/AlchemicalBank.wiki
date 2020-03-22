@@ -64,3 +64,6 @@ Mago che tiene il conto fino al raggiungimento di 10000 monete se è il secondo,
 
 ### JohnNash (460927)
 Mago razionale che ha trovato l'equilibrio di Nash perfetto del gioco.
+
+### MattiaSeravalli (455466)
+Mago che blocca il conto solo se si trova nell'unidicesimo o nel dodicesimo mese.
