@@ -36,7 +36,7 @@ tiene il conto finche non supera 90000 monete
 Mago che se è al sesto mese e ha guadagnato meno di 250 monete tiene aperto il fondo, se è a meno del sesto mese e ha meno di 100 monete tiene aperto il fondo, se è a più del sesto mese e ha più di 20000 monete liquida il fondo, altrimenti lo tiene aperto.
 
 ## FrancescoMaffia (Francesco Maffia)
-Mago da migliorare
+Mago che nel caso in cui ha un patrimonio totale sufficientemente maggiore dell'avversario, non permette all'avversario di superarlo
 
 ## AlessandroBianchi (Alessandro Bianchi)
 Mago che tiene il conto fino al decimo mese
