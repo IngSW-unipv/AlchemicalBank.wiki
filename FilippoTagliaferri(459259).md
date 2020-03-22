@@ -1,1 +1,0 @@
-Mago che tiene sempre il conto se è il giocatore n.2 e in caso contrario sceglie casualmente se tenere o chiudere il conto
