@@ -88,3 +88,7 @@ Guardo la differenza tra il mio fondo e quello del mio avversario. Provo ad arri
 
 ### SinghHaman (Haman Singh)
 Tiene il conto finchè non supera 15000 monete.
+
+### Paperino (Guglielmo Cassini)
+Se sono il mago uno tento di chiudere all'11° mese, se sono il secondo al 12°.
+Calcolo la differenza tra il mio totale accumulato ed il totale dell'avversario, se la differenza è maggiore di molto rischio lasciando invariati i mesi sopracitati oppure riducendo di poco; se la distanza tra i totali è poca riduco i mesi di chiusura del conto in base a dei coefficienti. Se sono in svantaggio lascio invariati i mesi.
