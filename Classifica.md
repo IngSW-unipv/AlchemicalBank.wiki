@@ -1,6 +1,6 @@
 ## Classifica finale
 
-Risultati ottenuti con 5000 anni di simulazione.
+Risultati ottenuti con (?) anni di simulazione.
 
 | N. | Mago | Guadagno |
 |---:|------|---------:|
