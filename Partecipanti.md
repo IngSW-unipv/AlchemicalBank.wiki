@@ -30,7 +30,7 @@ Mago che sta ancora riflettendo.
 
 ### AmatoFrancesco468497
 
-Il mago migliore che ci sia 😂
+Non un semplice mago, ma "IL MAGO"
 
 ### Lotito468449
 
