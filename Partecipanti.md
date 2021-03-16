@@ -19,3 +19,7 @@ Tiene il fondo finché non arriva a 100 monete.
 ### Scardovi470583Wizard
 
 Mago che non accetta le sconfitte
+
+### CattabrigaWizard
+
+Guarda quando ha perso il fondo e si muove di conseguenza.
