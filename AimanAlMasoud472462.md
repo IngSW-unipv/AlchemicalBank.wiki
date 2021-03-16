@@ -1,1 +1,0 @@
-Il mio mago imbroglia leggendo il codice sorgente degli altri, e stimando il valore medio al quale essi liquidano il fondo.
