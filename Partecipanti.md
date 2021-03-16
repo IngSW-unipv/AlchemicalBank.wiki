@@ -23,3 +23,7 @@ Mago che non accetta le sconfitte
 ### CattabrigaWizard
 
 Guarda quando ha perso il fondo e si muove di conseguenza.
+
+### Nucera445793
+
+Mago che sta ancora riflettendo.
