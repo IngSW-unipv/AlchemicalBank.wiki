@@ -11,3 +11,7 @@ Mago che non chiude mai il fondo.
 ### WackyWizard (predefinito)
 
 Mago che lancia una monetina per decidere se chiudere o meno il fondo.
+
+### Cusano123456
+
+Tiene il fondo finché non arriva a 100 monete.
