@@ -35,3 +35,7 @@ Il mago migliore che ci sia 😂
 ### Lotito468449
 
 Un mago che sta pensando alla strategia migliore
+
+### Terracciano467144
+
+Mago che sta capendo come usare la sua esperienza a "Sette e mezzo" a suo vantaggio
