@@ -30,4 +30,8 @@ Mago che sta ancora riflettendo.
 
 ### AmatoFrancesco468497
 
-Non un semplice mago, ma "IL MAGO" 
+Il mago migliore che ci sia 😂
+
+### Lotito468449
+
+Un mago che sta pensando alla strategia migliore
