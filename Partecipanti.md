@@ -27,3 +27,7 @@ Guarda quando ha perso il fondo e si muove di conseguenza.
 ### Nucera445793
 
 Mago che sta ancora riflettendo.
+
+### AmatoFrancesco468497
+
+Il mago migliore che ci sia 😂
