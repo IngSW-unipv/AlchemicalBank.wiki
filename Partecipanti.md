@@ -44,3 +44,7 @@ Mago che sta capendo come usare la sua esperienza a "Sette e mezzo" a suo vantag
 #### AimanAlMasoud472462
 
 Il mio mago imbroglia leggendo il codice degli altri, e stimando il valore medio al quale liquidano il fondo.
+
+### Accornero471318
+
+Mago che non sa di esserlo
