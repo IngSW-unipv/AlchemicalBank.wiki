@@ -48,3 +48,7 @@ Il mio mago imbroglia leggendo il codice degli altri, e stimando il valore medio
 ### Accornero471318
 
 Mago che non sa di esserlo
+
+### Falzone473685
+
+Mago strambo e paziente.
