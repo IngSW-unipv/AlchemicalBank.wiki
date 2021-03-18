@@ -52,3 +52,7 @@ Mago che non sa di esserlo
 ### Falzone473685
 
 Mago strambo e paziente.
+
+### Vecchio466550
+
+Mago paziente che aspetta il decimo mese per agire.
