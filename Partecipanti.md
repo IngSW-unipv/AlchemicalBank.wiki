@@ -56,3 +56,7 @@ Mago strambo e paziente.
 ### Vecchio466550
 
 Mago paziente che aspetta il decimo mese per agire.
+
+### Minaglia 470345
+
+Mago paziente.
