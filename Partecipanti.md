@@ -60,3 +60,7 @@ Mago paziente che aspetta il decimo mese per agire.
 ### Minaglia 470345
 
 Mago paziente.
+
+### Paladini471085
+
+Mago pazzerello.
