@@ -65,6 +65,10 @@ Mago. (guardare la wiki di Vacchini467102)
 Mago pazzerello.
 (guardare la wiki di Vacchini467102)
 
+### Minaglia4670345 🧙 (*Screaming Hairy Armadillo Team*)
+
+(guardare la wiki di Vacchini467102)
+
 ### AimanDontTrackMe_BlinduWizard466513
 
 Mago che prevede le mosse dell'avversario e che evita di essere tracciato da chi prova a prevedere le sue mosse
