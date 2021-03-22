@@ -64,3 +64,7 @@ Mago paziente.
 ### Paladini471085
 
 Mago pazzerello.
+
+### AimanDontTrackMe_BlinduWizard466513
+
+Mago che prevede le mosse dell'avversario e che evita di essere tracciato da chi prova a prevedere le sue mosse
