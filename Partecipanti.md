@@ -59,7 +59,7 @@ Mago paziente che aspetta il decimo mese per agire.
 
 ### Minaglia 470345
 
-Mago paziente.
+Mago. (guardare la wiki di Vacchini467102)
 
 ### Paladini471085
 
