@@ -40,8 +40,7 @@ Un mago che sta pensando alla strategia migliore
 
 Mago che evita che i curiosi provino a carpirne la strategia
 
-
-#### AimanAlMasoud472462
+### AimanAlMasoud472462
 
 Mago che imbroglia identificando l'avversario e cercando di prevedere la sua prossima mossa. 
 
@@ -77,6 +76,24 @@ Mago che prevede le mosse dell'avversario e che evita di essere tracciato da chi
 ### Francioli471642
 
 Mago che osserva il comportamento altrui e poi decide
+
+### MurerDanieleWizard 🧙 (*Screaming Hairy Armadillo Team*)
+
+Mago che fa parte della setta *Screaming Hairy Armadillo Team*, con il ruolo di *Master*.
+
+All'inizio di ogni anno il *Master* sa riconoscere se è stato assegnato al medesimo fondo di uno degli altri membri del team (*Partner*) (per i dettagli implementativi si rimanda ai commenti all'interno del codice sorgente).
+
+In base al mago con il quale il *Master* viene abbinato, egli segue due diverse strategie:
+
+ - **Strategia "Partner"** - Se il *Master* è in coppia con un *Partner*, mantiene il fondo per il maggior tempo possibile chiudendo a Novembre o a Dicembre in modo da massimizzare il suo profitto (sa che il *Partner* è d'accordo con lui e che non chiuderà mai il fondo);
+
+ - **Strategia "Average"** - La maggior parte dei maghi decide di liquidare il fondo nei mesi finali dell'anno: se il *Master* è in coppia con un mago che non fa parte della sua setta allora chiude a Novembre o a Dicembre (a volte però anticipa ad Ottobre se sospetta che l'altro cointestatario del conto stia attuando la stessa strategia).
+
+#### Mitigazione della strategia di *AimanAlMasoud472462*
+
+Nonostante le strategie precedenti forniscano ottime probabilità di vincita (compatibilmente con il numero di anni simulati che fa emergere in ogni caso la componente casuale se troppo basso), il mago *AimanAlMasoud472462* è ritenuto dal *Team* troppo pericoloso per poter essere lasciato agire indisturbato; questo ha portato ad una strategia mirata attuata dal *Master* per far fronte alla possibile minaccia:
+
+ - **Strategia "Aiman"** - *AimanAlMasoud472462* interpreta i messaggi di log della Banca Alchemica per poter identificare il mago che si trova a condividere il conto con lui anno dopo anno in modo da poterne simulare ed anticipare il comportamento. Tramite l'uso delle doti magiche in suo possesso apprese in decenni di studi, il *Master* riesce a disorientare _AimanAlMasoud472462_ inquinando il flusso dei messaggi di log analizzati dall'avversario (senza intaccare quelli effettivi generati dalla Banca Alchemica) e, sfruttando alcune peculiarità nell'implementazione della strategia del mago, ne modifica il comportamento per farlo agire (quasi) allo stesso modo dei *Partner* (facendogli boicottare i maghi avversari come se fosse un membro del *Team*).
 
 ### Vacchini467102 (*Screaming Hairy Armadillo Team*)
 
