@@ -28,7 +28,7 @@ Guarda quando ha perso il fondo e si muove di conseguenza.
 
 Mago che sta ancora riflettendo.
 
-**### AmatoFrancesco468497** 🧙 (*Screaming Hairy Armadillo ™️ 🥶*)
+### AmatoFrancesco468497 🧙 (*Screaming Hairy Armadillo ™️*) 🥶
 
 _"BETTER TOGETHER"_ (Look at Vacchini467102's Wizard wiki to understand) 
 
