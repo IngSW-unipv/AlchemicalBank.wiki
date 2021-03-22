@@ -1,1 +1,0 @@
-Mago che analizza quando chiudono gli altri e poi decide
