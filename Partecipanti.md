@@ -64,6 +64,7 @@ Mago paziente.
 ### Paladini471085
 
 Mago pazzerello.
+(guardare la wiki di Vacchini467102)
 
 ### AimanDontTrackMe_BlinduWizard466513
 
