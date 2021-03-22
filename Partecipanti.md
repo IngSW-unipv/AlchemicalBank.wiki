@@ -112,3 +112,7 @@ In base al mago con cui il *Partner* viene accoppiato, questo esegue una tra due
 - **Strategia "Master"** - Se il *Partner* è accoppiato col *Master*, non liquiderà mai il fondo, in modo che sia il *Master* a farlo a Novembre o Dicembre, così da fargli massimizzare i guadagni.
 
 - **Strategia "Stranger"** - Se il *Partner* incontra un qualsiasi altro giocatore, il suo obbiettivo è quello di boicottarlo. Alla prima possibilità liquiderà quindi il fondo così da fargli guadagnare il meno possibile.
+
+### Poggi471315
+
+Mago che cerca di prevedere e anticipare la mossa dell'avversario con un calcolo matematico
