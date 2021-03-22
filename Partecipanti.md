@@ -60,7 +60,7 @@ Mago paziente che aspetta il decimo mese per agire.
 
 Mago. (guardare la wiki di Vacchini467102)
 
-### Paladini471085
+### Paladini471085 🧙 (*Screaming Hairy Armadillo Team*)
 
 Mago pazzerello.
 (guardare la wiki di Vacchini467102)
