@@ -96,6 +96,8 @@ Nonostante le strategie precedenti forniscano ottime probabilità di vincita (co
 
  - **Strategia "Aiman"** - *AimanAlMasoud472462* interpreta i messaggi di log della Banca Alchemica per poter identificare il mago che si trova a condividere il conto con lui anno dopo anno in modo da poterne simulare ed anticipare il comportamento. Tramite l'uso delle doti magiche in suo possesso apprese in decenni di studi, il *Master* riesce a disorientare _AimanAlMasoud472462_ inquinando il flusso dei messaggi di log analizzati dall'avversario (senza intaccare quelli effettivi generati dalla Banca Alchemica) e, sfruttando alcune peculiarità nell'implementazione della strategia del mago, ne modifica il comportamento per farlo agire (quasi) allo stesso modo dei *Partner* (facendogli boicottare i maghi avversari come se fosse un membro del *Team*).
 
+**Aggiornamento degli ultimi minuti prima della scadenza**: molti altri maghi hanno adottato la stessa strategia di *AimanAlMasoud472462*, incrementando l'effetto del controattacco da parte del *Master*.
+
 ### Vacchini467102 🧙 (*Screaming Hairy Armadillo Team*)
 
 Mago che fa parte della setta *Screaming Hairy Armadillo Team*, con il ruolo di *Partner*.
