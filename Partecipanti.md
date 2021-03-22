@@ -30,7 +30,7 @@ Mago che sta ancora riflettendo.
 
 ## **### AmatoFrancesco468497**
 
-_"BETTER TOGETHER"_ (Look at Vacchini467102 Wizard wiki (Partner description section) to understand) 
+_"BETTER TOGETHER"_ (Look at Vacchini467102's Wizard wiki to understand) 
 
 _Member of Crazy Hairy Armadillo_ ™️ 🥶
 
