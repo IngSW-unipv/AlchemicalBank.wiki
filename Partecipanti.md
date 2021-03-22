@@ -36,9 +36,9 @@ Non un semplice mago, ma "IL MAGO"
 
 Un mago che sta pensando alla strategia migliore
 
-### Terracciano467144
+### AimanDontTrackMe_Terracciano467144
 
-Mago che sta capendo come usare la sua esperienza a "Sette e mezzo" a suo vantaggio
+Mago che evita che i curiosi provino a carpirne la strategia
 
 
 #### AimanAlMasoud472462
