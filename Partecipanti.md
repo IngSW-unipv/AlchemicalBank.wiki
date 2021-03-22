@@ -73,3 +73,7 @@ Mago che prevede le mosse dell'avversario e che evita di essere tracciato da chi
 ### AimanDontTrackMe_RognoniFilippoWizard
 
 Mago che prevede le mosse dell'avversario e che evita di essere tracciato da chi prova a prevedere le sue mosse
+
+### Francioli471642
+
+Mago che osserva il comportamento altrui e poi decide
