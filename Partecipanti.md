@@ -77,3 +77,15 @@ Mago che prevede le mosse dell'avversario e che evita di essere tracciato da chi
 ### Francioli471642
 
 Mago che osserva il comportamento altrui e poi decide
+
+### Vacchini467102 (*Screaming Hairy Armadillo Team*)
+
+Mago che fa parte della setta *Screaming Hairy Armadillo Team*, con il ruolo di *Partner*.
+
+All'inizio di ogni anno il *Partner* sa riconoscere se è stato assegnato al medesimo fondo del *Master* (per dettagli implementativi si rimanda ai commenti all'interno del codice sorgente).
+
+In base al mago con cui il *Partner* viene accoppiato, questo esegue una tra due diverse strategie:
+
+- **Strategia "Master"** - Se il *Partner* è accoppiato col *Master*, non liquiderà mai il fondo, in modo che sia il *Master* a farlo a Novembre o Dicembre, così da fargli massimizzare i guadagni.
+
+- **Strategia "Stranger"** - Se il *Partner* incontra un qualsiasi altro giocatore, il suo obbiettivo è quello di boicottarlo. Alla prima possibilità liquiderà quindi il fondo così da fargli guadagnare il meno possibile.
