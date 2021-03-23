@@ -116,3 +116,8 @@ In base al mago con cui il *Partner* viene accoppiato, questo esegue una tra due
 ### Poggi471315
 
 Mago che cerca di prevedere e anticipare la mossa dell'avversario con un calcolo matematico
+
+### Sette471938 Wizard 🧙‍♂️
+
+Mago che è arrivato terzo grazie ad una botta di... fortuna. Approfittando anche di coloro i quali incassavano solo nel caso in cui "timespan == 12" e sperando di trovarsi contro di loro.
+GG WP a tutti!
